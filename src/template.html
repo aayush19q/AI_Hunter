@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI Hunter — Blacksite 07</title>
+<style>/*CSS*/</style></head><body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 3L20 12 5 21Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M10 2H14L15 5 17 6 20 5 22 9 20 11V13L22 15 20 19 17 18 15 19 14 22H10L9 19 7 18 4 19 2 15 4 13V11L2 9 4 5 7 6 9 5Z"/><circle cx="12" cy="12" r="3.25"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z M15 8Q19 12 15 16M18 5Q25 12 18 19"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z M16 9L22 15M22 9L16 15"/></symbol>
+<symbol id="card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10H22M5 15H10"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2L4 14H11L10 22L20 10H13Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 5L12 12 5 19M12 5L19 12 12 19"/></symbol>
+<symbol id="torch" viewBox="0 0 24 24"><path d="M6 3H18V8L15 12V21H9V12L6 8ZM6 7H18M12 14V16"/></symbol>
+</defs></svg>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="shade"></div>
+  <div id="status"><div class="mono" id="goal"></div><div class="track"><svg><use href="#card"/></svg><span id="counter"></span><i></i><svg id="powerIcon"><use href="#bolt"/></svg><span id="power"></span></div></div>
+  <div id="radar"><canvas id="map" width="510" height="450"></canvas><div id="maplabel">M &nbsp; FACILITY MAP</div><div id="legend" hidden><b>Gold cards</b> &nbsp; <em>Cyan lockers</em> &nbsp; P Power &nbsp; E Exit</div></div>
+  <div id="threat" class="mono"></div><div id="dot"></div>
+  <div id="hint"></div><div id="toast" class="mono"></div>
+  <div id="vitals"><span id="pace" class="mono"></span><div id="bar"><div></div></div></div>
+  <div id="timer" class="mono"><svg><use href="#torch"/></svg><span></span></div>
+  <div id="slats" hidden></div>
+</div>
+<div id="screen">
+  <div id="cover"></div><div id="grain"></div><div id="embers"></div>
+  <header>
+    <div class="brand"><div class="mark"><i></i><i></i><i></i></div>BLACKSITE <strong>07</strong></div>
+    <div class="tools"><button id="sound" aria-label="Mute sound" title="Mute sound"><svg><use href="#volume"/></svg></button><button id="fullscreen" aria-label="Fullscreen" title="Fullscreen"><svg><use href="#expand"/></svg></button></div>
+  </header>
+  <main id="menu">
+    <div class="eyebrow mono"><i></i> FIRST-PERSON SURVIVAL</div>
+    <h1><span>AI</span> HUNTER</h1>
+    <p>Find five keycards. Restore power. Escape.</p>
+    <nav>
+      <button class="primary" id="start"><svg><use href="#play"/></svg>Start mission<svg class="arrows"><use href="#arrow"/></svg></button>
+      <button id="help"><svg><use href="#book"/></svg>How to play</button>
+      <button id="settings"><svg><use href="#gear"/></svg>Settings</button>
+    </nav>
+    <span id="error" role="alert"></span>
+  </main>
+  <section id="panel" hidden></section>
+  <footer class="mono"><div><i></i> HUNTER ONLINE <svg viewBox="0 0 90 20"><path d="M0 10H17L21 6 25 13 30 2 35 19 39 8 42 10H90"/></svg></div><div>BUILD 1.0.0<span></span></div></footer>
+</div>
+<!-- LICENSES -->
+<script>/*JS*/</script></body></html>
